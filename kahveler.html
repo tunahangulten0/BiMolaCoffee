@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kahveler</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+body{
+    background:#f4f4f4;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* NAVBAR */
+.navbar{
+    background:#064635;
+}
+
+.navbar-brand{
+    font-weight:bold;
+}
+
+.nav-link{
+    color:white !important;
+    transition:0.3s;
+}
+
+.nav-link:hover{
+    color:#00ffcc !important;
+    transform:translateY(-2px);
+}
+
+/* HEADER */
+.page-title{
+    text-align:center;
+    margin:50px 0;
+    font-weight:bold;
+    color:#064635;
+}
+
+/* FLIP CARDS */
+.flip-card {
+    perspective: 1000px;
+    height: 300px;
+}
+
+.flip-card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.6s;
+    transform-style: preserve-3d;
+}
+
+.flip-card:hover .flip-card-inner {
+    transform: rotateY(180deg);
+}
+
+.flip-card-front,
+.flip-card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.flip-card-front {
+    background: white;
+}
+
+.flip-card-back {
+    transform: rotateY(180deg);
+    background: linear-gradient(135deg,#064635,#0b8457);
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:15px;
+    text-align:center;
+    font-size:14px;
+}
+
+/* CARD TITLE & PRICE */
+.card-title {
+    font-weight:bold;
+    font-size:16px;
+}
+.price {
+    font-weight:bold;
+    font-size:14px;
+    color:#064635;
+}
+
+/* FOOTER */
+.footer{
+    background:#064635;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:60px;
+}
+
+.footer small{
+    color:#ccc;
+}
+
+</style>
+
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark">
+<div class="container">
+<a class="navbar-brand" href="index.html">☕ Bi_Mola Coffee</a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="collapse navbar-collapse" id="navbarNav">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="kahveler.html">Kahveler</a></li>
+<li class="nav-item"><a class="nav-link" href="sicak-icecekler.html">Sıcak İçecekler</a></li>
+<li class="nav-item"><a class="nav-link" href="milkshake.html">Milkshake</a></li>
+<li class="nav-item"><a class="nav-link" href="frozen.html">Frozen</a></li>
+<li class="nav-item"><a class="nav-link active" href="tatlilar.html">Tatlılar</a></li>
+<li class="nav-item"><a class="nav-link" href="sandivicler.html">Sandviçler</a></li>
+</ul>
+</div>
+</div>
+</nav>
+
+<div class="container">
+<h1 class="page-title">KAHVELER</h1>
+<div class="row">
+
+<!-- 1 Americano -->
+<div class="col-sm-6 col-md-4 col-lg-3 mb-4">
+<div class="flip-card shadow-lg">
+<div class="flip-card-inner">
+<div class="flip-card-front">
+<img src="https://source.unsplash.com/400x300/?americano">
+<div class="p-3 text-center">
+<div class="card-title">Americano</div>
+<div class="price">₺45</div>
+</div>
+</div>
+<div class="flip-card-back">Espresso üzerine sıcak su eklenir.</div>
+</div>
+</div>
+</div>
+
+<!-- 2 Cappuccino -->
+<div class="col-sm-6 col-md-4 col-lg-3 mb-4">
+<div class="flip-card shadow-lg">
+<div class="flip-card-inner">
+<div class="flip-card-front">
+<img src="https://source.unsplash.com/400x300/?cappuccino">
+<div class="p-3 text-center">
+<div class="card-title">Cappuccino</div>
+<div class="price">₺55</div>
+</div>
+</div>
+<div class="flip-card-back">Espresso + süt + bol köpük.</div>
+</div>
+</div>
+</div>
+
+<!-- 3 Macchiato -->
+<div class="col-sm-6 col-md-4 col-lg-3 mb-4">
+<div class="flip-card shadow-lg">
+<div class="flip-card-inner">
+<div class="flip-card-front">
+<img src="https://source.unsplash.com/400x300/?macchiato">
+<div class="p-3 text-center">
+<div class="card-title">Macchiato</div>
+<div class="price">₺50</div>
+</div>
+</div>
+<div class="flip-card-back">Espresso üzerine az süt köpüğü.</div>
+</div>
+</div>
+</div>
+
+<!-- 4 Caramel Macchiato -->
+<div class="col-sm-6 col-md-4 col-lg-3 mb-4">
+<div class="flip-card shadow-lg">
+<div class="flip-card-inner">
+<div class="flip-card-front">
+<img src="https://source.unsplash.com/400x300/?caramel-macchiato">
+<div class="p-3 text-center">
+<div class="card-title">Caramel Macchiato</div>
+<div class="price">₺65</div>
+</div>
+</div>
+<div class="flip-card-back">Vanilyalı süt + espresso + karamel sos.</div>
+</div>
+</div>
+</div>
+
+<!-- 5 Cortado -->
+<div class="col-sm-6 col-md-4 col-lg-3 mb-4">
+<div class="flip-card shadow-lg">
+<div class="flip-card-inner">
+<div class="flip-card-front">
+<img src="https://source.unsplash.com/400x300/?cortado">
+<div class="p-3 text-center">
+<div class="card-title">Cortado</div>
+<div class="price">₺48</div>
+</div>
+</div>
+<div class="flip-card-back">Espresso ve sıcak süt eşit oranlı.</div>
+</div>
+</div>
+</div>
+
+<!-- 6 Double Espresso -->
+<div class="col-sm-6 col-md-4 col-lg-3 mb-4">
+<div class="flip-card shadow-lg">
+<div class="flip-card-inner">
+<div class="flip-card-front">
+<img src="https://source.unsplash.com/400x300/?espresso">
+<div class="p-3 text-center">
+<div class="card-title">Double Espresso</div>
+<div class="price">₺40</div>
+</div>
+</div>
+<div class="flip-card-back">İki shot espresso.</div>
+</div>
+</div>
+</div>
+
+<!-- 7 Espresso -->
+<div class="col-sm-6 col-md-4 col-lg-3 mb-4">
+<div class="flip-card shadow-lg">
+<div class="flip-card-inner">
+<div class="flip-card-front">
+<img src="https://source.unsplash.com/400x300/?espresso-shot">
+<div class="p-3 text-center">
+<div class="card-title">Espresso</div>
+<div class="price">₺35</div>
+</div>
+</div>
+<div class="flip-card-back">Yoğun ve sert kahve özü.</div>
+</div>
+</div>
+</div>
+
+<!-- 8 Flat White -->
+<div class="col-sm-6 col-md-4 col-lg-3 mb-4">
+<div class="flip-card shadow-lg">
+<div class="flip-card-inner">
+<div class="flip-card-front">
+<img src="https://source.unsplash.com/400x300/?flat-white">
+<div class="p-3 text-center">
+<div class="card-title">Flat White</div>
+<div class="price">₺58</div>
+</div>
+</div>
+<div class="flip-card-back">Espresso + ince süt köpüğü.</div>
+</div>
+</div>
+</div>
+
+<!-- 9 Latte -->
+<div class="col-sm-6 col-md-4 col-lg-3 mb-4">
+<div class="flip-card shadow-lg">
+<div class="flip-card-inner">
+<div class="flip-card-front">
+<img src="https://source.unsplash.com/400x300/?latte">
+<div class="p-3 text-center">
+<div class="card-title">Latte</div>
+<div class="price">₺60</div>
+</div>
+</div>
+<div class="flip-card-back">Bol sütlü, yumuşak içim.</div>
+</div>
+</div>
+</div>
+
+<!-- 10 Mocha -->
+<div class="col-sm-6 col-md-4 col-lg-3 mb-4">
+<div class="flip-card shadow-lg">
+<div class="flip-card-inner">
+<div class="flip-card-front">
+<img src="https://source.unsplash.com/400x300/?mocha">
+<div class="p-3 text-center">
+<div class="card-title">Mocha</div>
+<div class="price">₺65</div>
+</div>
+</div>
+<div class="flip-card-back">Espresso + süt + çikolata.</div>
+</div>
+</div>
+</div>
+
+<!-- 11 Şuruplu Kahve -->
+<div class="col-sm-6 col-md-4 col-lg-3 mb-4">
+<div class="flip-card shadow-lg">
+<div class="flip-card-inner">
+<div class="flip-card-front">
+<img src="https://source.unsplash.com/400x300/?coffee-syrup">
+<div class="p-3 text-center">
+<div class="card-title">Şuruplu Kahve</div>
+<div class="price">₺62</div>
+</div>
+</div>
+<div class="flip-card-back">Vanilya veya karamel aromalı.</div>
+</div>
+</div>
+</div>
+
+<!-- 12 Türk Kahvesi -->
+<div class="col-sm-6 col-md-4 col-lg-3 mb-4">
+<div class="flip-card shadow-lg">
+<div class="flip-card-inner">
+<div class="flip-card-front">
+<img src="https://source.unsplash.com/400x300/?turkish-coffee">
+<div class="p-3 text-center">
+<div class="card-title">Türk Kahvesi</div>
+<div class="price">₺40</div>
+</div>
+</div>
+<div class="flip-card-back">Cezvede pişirilir, telveli servis edilir.</div>
+</div>
+</div>
+</div>
+
+<!-- 13 Affogato -->
+<div class="col-sm-6 col-md-4 col-lg-3 mb-4">
+<div class="flip-card shadow-lg">
+<div class="flip-card-inner">
+<div class="flip-card-front">
+<img src="https://source.unsplash.com/400x300/?affogato">
+<div class="p-3 text-center">
+<div class="card-title">Affogato</div>
+<div class="price">₺70</div>
+</div>
+</div>
+<div class="flip-card-back">Dondurma üzerine espresso.</div>
+</div>
+</div>
+</div>
+
+<!-- 14 Ristretto -->
+<div class="col-sm-6 col-md-4 col-lg-3 mb-4">
+<div class="flip-card shadow-lg">
+<div class="flip-card-inner">
+<div class="flip-card-front">
+<img src="https://source.unsplash.com/400x300/?ristretto">
+<div class="p-3 text-center">
+<div class="card-title">Ristretto</div>
+<div class="price">₺38</div>
+</div>
+</div>
+<div class="flip-card-back">Kısa çekilmiş yoğun espresso.</div>
+</div>
+</div>
+</div>
+
+<!-- 15 Sıcak Çikolata -->
+<div class="col-sm-6 col-md-4 col-lg-3 mb-4">
+<div class="flip-card shadow-lg">
+<div class="flip-card-inner">
+<div class="flip-card-front">
+<img src="https://source.unsplash.com/400x300/?hot-chocolate">
+<div class="p-3 text-center">
+<div class="card-title">Sıcak Çikolata</div>
+<div class="price">₺55</div>
+</div>
+</div>
+<div class="flip-card-back">Kakao + süt ile yapılır.</div>
+</div>
+</div>
+</div>
+
+<!-- 16 Kahve ve Çikolata -->
+<div class="col-sm-6 col-md-4 col-lg-3 mb-4">
+<div class="flip-card shadow-lg">
+<div class="flip-card-inner">
+<div class="flip-card-front">
+<img src="https://source.unsplash.com/400x300/?coffee-chocolate">
+<div class="p-3 text-center">
+<div class="card-title">Kahve & Çikolata</div>
+<div class="price">₺68</div>
+</div>
+</div>
+<div class="flip-card-back">Kahve ve çikolatanın özel kombinasyonu.</div>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+
+<div class="footer">
+<small>QR ile erişilen dijital menü • Bi_Mola Coffee © 2026 Tüm Hakları Saklıdır</small>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
